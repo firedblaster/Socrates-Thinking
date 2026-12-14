@@ -78,7 +78,7 @@ git clone https://github.com/firedblaster/Socrates-Thinking.git ~/.claude/skills
 ```
 
 **Claude apps (claude.ai / desktop)**
-Download `SKILL.md`, zip it inside a folder named `socrates-thinking`, and upload it under *Settings → Capabilities → Skills* (where available for your plan).
+Download `SKILL.md`, zip it inside a folder named `socrates-thinking`, and upload it as a custom skill in Claude's settings (see [Anthropic's help center](https://support.claude.com) for where skills live on your plan).
 
 ## Usage
 

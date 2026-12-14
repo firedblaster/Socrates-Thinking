@@ -2,7 +2,7 @@
 
 **A thinking partner that argues with you instead of answering for you.**
 
-Socrates-Thinking is a Claude skill for going deep on an idea without handing your thinking to the AI. You and Claude first agree on the principles you both accept. Then you question, challenge and test the idea from that shared ground until you understand it, and until you know which parts of that understanding are yours.
+Socrates-Thinking is a Claude skill for going deep on an idea without handing your thinking to the AI. You and Claude first agree on the principles. Then you question, challenge and test the idea from that shared ground until you understand it, and until you know which parts of that understanding are yours.
 
 ![Agent Skill](https://img.shields.io/badge/Claude-Agent%20Skill-D97757?style=for-the-badge)
 ![License: MIT](https://img.shields.io/badge/License-MIT-yellow?style=for-the-badge)

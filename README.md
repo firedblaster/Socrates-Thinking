@@ -51,7 +51,7 @@ flowchart TD
     B -. "socrates-exit" .-> J["Normal chat resumes"]
 ```
 
-1. **Agree the ground.** Claude proposes the foundations (laws, definitions, constraints, goals) and the conditions under which each holds. You add, remove or amend items until both sides accept them. You also agree a tie-breaker, ideally a check from one level deeper than the foundations, because a check built on the same assumptions inherits their errors.
+1. **Agree the ground.** Claude proposes the foundations (laws, definitions, constraints, goals) and the conditions under which each holds. You add, remove or amend items until both sides accept them. You also agree a tie-breaker, ideally a check from one level deeper than the foundations, because a check built on the same assumptions inherits its errors.
 2. **Map your position.** You state your goal, your current claim, any hunch you cannot yet justify, and where you are least sure.
 3. **Argue.** Each turn makes one move from a toolkit of question types. Claude may give its own view, but labels it: `[Claim]` for a position it will defend, `[Hunch, ~60%]` for an intuition that carries no authority until argued.
 4. **Resolve disagreements.** A dispute climbs a ladder: derive, run a sanity check, apply the agreed tie-breaker, audit the foundations, and only then record it as open. A suspect assumption becomes a test with a quantity, a threshold and a comparison, and simplifications are varied one at a time to find the one that fails.
